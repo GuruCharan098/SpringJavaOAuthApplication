@@ -1,0 +1,17 @@
+#Maven 
+target/
+
+#Eclipse
+.classpath
+.project
+.setting/
+
+#log
+*.log
+
+# Application properties conataining secrets
+src/main/resources/application.properties
+
+# OS files
+.DS_Store
+Thumbs.db
